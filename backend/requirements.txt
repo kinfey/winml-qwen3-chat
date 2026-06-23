@@ -1,0 +1,5 @@
+# Backend deps not already provided by winml-cli.
+# winml-cli (which pulls in torch, transformers, onnxruntime-windowsml, fastapi,
+# uvicorn) must already be installed in the active environment — see repo README.
+fastapi>=0.115
+uvicorn>=0.30

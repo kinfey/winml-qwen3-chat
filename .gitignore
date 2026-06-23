@@ -1,0 +1,36 @@
+# ---- .NET / WinUI build output ----
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+publish/
+*.user
+*.suo
+.vs/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+winml-env/
+.uv/
+
+# ---- winml-cli build artifacts (large model outputs) ----
+output/
+*.onnx
+*.onnx.data
+*.onnx.bin
+compiled_qnn.bin
+quantized_npu_ctx_qnn.bin
+
+# ---- Runtime logs ----
+*.log
+*.err
+server_run.log
+server_run.err
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db

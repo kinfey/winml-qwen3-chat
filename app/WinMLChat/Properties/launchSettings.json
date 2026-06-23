@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "WinMLChat (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "WinMLChat (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
